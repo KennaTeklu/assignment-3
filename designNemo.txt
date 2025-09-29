@@ -1,0 +1,18 @@
+Stack was absolutely the right choice for undo/redo because obviously,
+it calls the “last in” to display to the user first (just like “recents” section in our phone).
+Otherwise it would probably be irrelevant information from the
+first time you used the browser/device. LIFO
+ 
+And as for the help desk, since we're handling customers,
+It would only be fair to help a person who arrived first.
+Unless there is an emergency, that is how businesses handle things. 
+FIFO (a common word in the retail world where I worked)
+FIFO is used for expiration date (for shelfing properly), It wouldn’t probably 
+work for iPhone where the latest models are probably advertised heavily and have 
+to be displayed in the front, even though they might still have a lot in stock from 
+past models. 
+ 
+As discussed in the sections before when learning about linked lists, using linked lists 
+like these, we're able to efficiently and smoothly make changes. and in both situations 
+where updates are required very often, our list would be more feasible to use.
+
